@@ -21,8 +21,8 @@ print(df.groupby('class')['survived'].mean())
 print(df.groupby('embark_town')['survived'].mean())
 
 #Task 4
-print(df.query("sex == 'female' and "pclass == 1))
-print(df[(df['sex'] == 'female') & (df['pclass'] == 1)])
+#print(df.query("sex == 'female' and "pclass == 1))
+#print(df[(df['sex'] == 'female') & (df['pclass'] == 1)])
 female_count = len(df[(df['sex'] == 'female') & (df['pclass'] == 1)])
 print(female_count)
 
@@ -53,13 +53,12 @@ summary_table = summary_table.sort_values(by='survival_rate', ascending=False)
 #Task 7
 # Create the final DataFrame grouped by sex and class
 final_df = df.groupby(['sex', 'pclass']).agg(
-    passenger_count=('survived', 'count'),
-    survival_rate=('survived', lambda x: x.mean() * 100)
+    passenger_count1=('survived', 'count'),
+    survival_rate1=('survived', lambda x: x.mean() * 100)
 ).reset_index()
 
 # Sort by survival_rate descending
 final_df = final_df.sort_values(by='survival_rate', ascending=False)
 
 final_df = final_df.rename(columns={'pclass': 'class'})
-
 print(final_df)
