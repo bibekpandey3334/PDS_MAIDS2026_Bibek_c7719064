@@ -3,7 +3,7 @@
 **Author:** Bibek Pandey (`c7719064`)  
 **Institution:** Leeds Beckett University  
 
-This repository contains weekly practical exercises, data manipulation scripts, statistical analyses, and machine learning implementations completed for the **Programming for Data Science** module.
+This repository contains weekly practical exercises, data manipulation scripts, statistical analyses, and machine learning implementations project completed for the **Programming for Data Science** module.
 
 ---
 
@@ -22,6 +22,10 @@ This repository contains weekly practical exercises, data manipulation scripts, 
 | **Week 8** | `Week_8.1_Linear_Regression.py`<br>`week_8.2_Mini_Case_study.py` | Predictive modeling with Linear Regression and applying end-to-end ML workflows in a mini case study. |
 | **Week 9** | `Week_9_Working_with_Pickle.py` | Machine learning model serialization and deserialization using `pickle`. |
 | **Week 10** | `Week_10_Build_GUI_using_Gardio.py` | Building interactive web GUIs and deploying machine learning models using **Gradio**. |
+
+### Project
+This  is the project folder about containing the financial fraud detection datasets and code for running this project.
+
 
 ### Folders
 * **`File/`**: Supporting datasets and external data files used across weekly scripts.
@@ -43,7 +47,7 @@ This repository contains weekly practical exercises, data manipulation scripts, 
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/bibekpandey3334/PDS_MAIDS2026_Bibek_c7719064.git](https://github.com/bibekpandey3334/PDS_MAIDS2026_Bibek_c7719064.git)
+   git clone [https://github.com/bibekpandey3334/PDS_MAIDS2026_Bibek_c7719064.git]
    cd PDS_MAIDS2026_Bibek_c7719064
 
 ## Set up a virtual environment and install dependencies:
