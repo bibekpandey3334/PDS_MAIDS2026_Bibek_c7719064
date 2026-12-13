@@ -1,5 +1,4 @@
 #Data preprocessing
-
 import numpy as np
 import pandas as pd
 import seaborn as sns
@@ -41,23 +40,23 @@ plt.show()
 #separating the dependent and independent values....
 #X-Independent variable
 X1 = dataset.iloc[:, 1:2].values
-print(X)
+print(X1)
 
 #y-dependent or target variable
 y1 = dataset.iloc[:, 2].values
-print(y)
+print(y1)
 
 
 
 
 
 #Task 2:Splitting the dataset into training and testing set
-X=dataset[["Weight"]]
-y=dataset[["Height"]]
-# print(X)
-# print(y)
+X_w=dataset[["Weight"]]
+y_h=dataset[["Height"]]
+# print(X_w)
+# print(y_h)
 from sklearn.model_selection import train_test_split
-X_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=123)
+X_train, X_test, y_train, y_test = train_test_split(X_w, y_h, test_size=0.2, random_state=123)
 
 #Creating linear regression model
 from sklearn.linear_model import LinearRegression
@@ -65,9 +64,6 @@ regressor = LinearRegression()
 regressor.fit(X_train, y_train)
 #
 #predicting the test set
-y_pred = regressor.predict(X_test)
-
-# Predicting the Test set results
 y_pred = regressor.predict(X_test)
 print('Coefficients: ', regressor.coef_)
 # The mean squared error
