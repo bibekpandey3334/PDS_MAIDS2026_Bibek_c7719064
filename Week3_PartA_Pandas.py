@@ -21,7 +21,7 @@ print(df.iloc[10:20])
 print(df.loc[0:5, ['total_bill', 'tip']])
 
 #Mini Task
-print(df.tail(5))
+print(df.tail(6))
 print(df.loc[20:30, ['total_bill', 'size']])
 
 
