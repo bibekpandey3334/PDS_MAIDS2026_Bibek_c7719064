@@ -2,7 +2,6 @@
 import numpy as np
 import pandas as pd
 from sklearn import model_selection
-from statistics import LinearRegression
 from sklearn.linear_model import LogisticRegression
 from sklearn.linear_model import LinearRegression
 import pickle
