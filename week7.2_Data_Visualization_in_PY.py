@@ -3,10 +3,6 @@ import numpy as np
 import ssl
 ssl._create_default_https_context = ssl._create_unverified_context
 
-#Checking Matplotlib Version
-# print(matplotlib.__version__)
-
-
 #Draw a line in a diagram from position (0,0) to position (6,250):
 xpoints = np.array([0, 6])
 ypoints = np.array([0, 250])
@@ -42,7 +38,7 @@ plt.subplot(2, 1, 1)
 plt.plot(x,y)
 plt.show()
 
-Draw 6 plots:
+#Draw 6 plots:
 x = np.array([0, 1, 2, 3])
 y = np.array([3, 8, 1, 10])
 
