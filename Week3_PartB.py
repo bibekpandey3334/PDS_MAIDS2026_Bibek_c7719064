@@ -43,12 +43,12 @@ print(survival_by_age_group)
 # Group by class (pclass) and sex, then compute count and survival rate percentage
 summary_table = df.groupby(['pclass', 'sex']).agg(
     passenger_count=('survived', 'count'),
-    survival_rate=('survived', lambda x: x.mean() * 100)
+    survival_rate1=('survived', lambda x: x.mean() * 100)
 ).reset_index()
 
 # Sort the results by survival rate in descending order
-summary_table = summary_table.sort_values(by='survival_rate', ascending=False)
- print(summary_table)
+summary_table = summary_table.sort_values(by='survival_rate1', ascending=False)
+print(summary_table)
 
 #Task 7
 # Create the final DataFrame grouped by sex and class
@@ -58,7 +58,7 @@ final_df = df.groupby(['sex', 'pclass']).agg(
 ).reset_index()
 
 # Sort by survival_rate descending
-final_df = final_df.sort_values(by='survival_rate', ascending=False)
+final_df = final_df.sort_values(by='survival_rate1', ascending=False)
 
 final_df = final_df.rename(columns={'pclass': 'class'})
 print(final_df)
