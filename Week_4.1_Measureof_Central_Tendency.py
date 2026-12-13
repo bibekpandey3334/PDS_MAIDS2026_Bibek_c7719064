@@ -11,8 +11,8 @@ d1 = {
     "Rating": [4.23, 3.24, 3.98, 2.56, 3.20]
 }
 
-df = pd.DataFrame(d1)
-print(df.mean(numeric_only=True))
+df1 = pd.DataFrame(d1)
+print(df1.mean(numeric_only=True))
 
 # Calculation Mean and Median
 #Create a Dictionary of series
@@ -32,14 +32,11 @@ print ("Median Values in the Distribution")
 print(df.median(numeric_only=True))
 
 #Calculate Mode
+print ("Mode Values in the Distribution")
 print(df.mode(numeric_only=True))
 
 #Calculating Standard Deviation
-
-
-
-# Calculate the standard deviation
-print(df.std())
+print(df.std(numeric_only=True))
 
 #Measure of Skewness
 print(df.skew(numeric_only=True))
@@ -131,14 +128,14 @@ plt.show()
 
 
 #Python – Correlation
-df = sns.load_dataset('iris')
+df_iris = sns.load_dataset('iris')
 
 # without regression
 # sns.pairplot(df, kind="scatter")
 # plt.show()
 
 # Calculate the correlation matrix
-correlation_matrix = df.corr(numeric_only=True)
+correlation_matrix = df_iris.corr(numeric_only=True)
 
 # Create the heatmap
 plt.figure(figsize=(8, 6))
