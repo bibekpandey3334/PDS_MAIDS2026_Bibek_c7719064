@@ -168,10 +168,9 @@ Recall is particularly important in fraud detection because missing fraudulent t
    cd PDS_MAIDS2026_Bibek_c7719064
 
 ### Set up a virtual environment and install dependencies:
-python -m venv venv
-source venv/bin/activate  # On Windows Git Bash: source venv/Scripts/activate
+```bash
 pip install numpy pandas matplotlib seaborn scikit-learn gradio
-
+```
 
 ### Conclusion
 
