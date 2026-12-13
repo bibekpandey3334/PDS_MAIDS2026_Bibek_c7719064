@@ -34,14 +34,14 @@ x = np.linspace(0, 2 * pi, 100)
 y = np.sin(x)
 print(y)
 
-a = np.array([20, 30, 40, 50])
-b = np.arange(4)
-print(a)
-print(b)
+num_a = np.array([20, 30, 40, 50])
+num_b = np.arange(4)
+print(num_a)
+print(num_b)
 
-print(a - b)
-print(b ** 2)
-print(10 * np.sin(a))
+print(num_a - num_b)
+print(num_b ** 2)
+print(10 * np.sin(num_a))
 
 
 #Matrix Multiplication
