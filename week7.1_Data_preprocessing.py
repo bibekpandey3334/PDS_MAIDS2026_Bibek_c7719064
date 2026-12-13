@@ -9,18 +9,18 @@ product_df = pd.DataFrame(data=product_data, index=indexes, columns=columns_name
 print(product_df)
 
 #Using Dictionaries
-product_data={'product': ['e-book', 'plants', 'Pencil'], 'unit_sold': [2000, 5000, 3000]}
-product_df = pd.DataFrame(data=product_data)
-print(product_df)
+product_data_new={'product': ['e-book', 'plants', 'Pencil'], 'unit_sold': [2000, 5000, 3000]}
+product_df_new = pd.DataFrame(data=product_data_new)
+print(product_df_new)
 
 
 #Using numpy
 products = np.array([['','product','unit_sold'], [1, 'E-book',2000],
                     [2, 'Plants', 6000], [3, 'Pencil', 3000]])
 
-product_pf = pd.DataFrame(data=products[1:,1:],index=products[1:,0 ],
+product_pf1 = pd.DataFrame(data=products[1:,1:],index=products[1:,0 ],
                           columns=products[0,1:])
-print(product_pf)
+print(product_pf1)
 
 df = pd.read_csv('File/dirtydata.csv')
 print(df.head(10))
