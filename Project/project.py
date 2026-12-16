@@ -2,7 +2,6 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
-
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 from sklearn.ensemble import RandomForestClassifier
@@ -12,8 +11,7 @@ from sklearn.metrics import (
     accuracy_score,
     precision_score,
     recall_score,
-    f1_score,
-    roc_auc_score
+    f1_score
 )
 
 import warnings
@@ -56,8 +54,8 @@ plt.figure(figsize=(7,5))
 
 sns.countplot(data=df, x='isFraud')
 
-plt.title('Fraudulent vs Legitimate Transactions')
-plt.xlabel('Transaction (0 = Legitimate, 1 = Fraud)')
+plt.title('Fraudulent vs Genuine Transactions')
+plt.xlabel('Transaction (0 = Genuine, 1 = Fraud)')
 plt.ylabel('Count')
 
 plt.show()
@@ -137,9 +135,10 @@ sns.heatmap(
     annot=True,
     fmt='d',
     cmap='Blues',
-    xticklabels=['Legitimate', 'Fraud'],
-    yticklabels=['Legitimate', 'Fraud']
+    xticklabels=['Genuine', 'Fraud'],
+    yticklabels=['Genuine', 'Fraud']
 )
+
 
 plt.title('Fraud Detection Confusion Matrix')
 plt.xlabel('Predicted')
@@ -186,4 +185,8 @@ import pickle
 with open('fraud_detection_model.pkl', 'wb') as file:
     pickle.dump(model, file)
 
-print("Model saved successfully!")
+with open("feature_columns.pkl", "wb") as file:
+    pickle.dump(X_train.columns.tolist(), file)
+
+print("Model  and Feature  columns saved successfully!")
+
